@@ -1,0 +1,130 @@
+/* General Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation Menu - Essential for Grade */
+nav {
+    background: #2c3e50;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .logo { font-size: 1.5rem; font-weight: bold; letter-spacing: 2px; }
+
+nav ul { display: flex; list-style: none; }
+
+nav ul li { margin-left: 20px; position: relative; }
+
+nav ul li a { color: white; text-decoration: none; font-weight: 500; font-size: 0.9rem; }
+
+/* Dropdown para sa 10 pages requirement */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: #34495e;
+    min-width: 200px;
+    top: 100%;
+    right: 0;
+    border-radius: 0 0 5px 5px;
+}
+
+.dropdown:hover .dropdown-content { display: block; }
+
+.dropdown-content li { margin: 0; padding: 10px; border-bottom: 1px solid #2c3e50; }
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/basketball1.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+/* Content Sections */
+.section { padding: 100px 10%; text-align: center; }
+.grey-bg { background-color: #ebedee; }
+h2 { margin-bottom: 30px; font-size: 2.5rem; color: #2c3e50; }
+
+/* Gallery Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover { transform: translateY(-10px); }
+
+.card img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; }
+
+.caption { margin-top: 15px; font-weight: bold; color: #2c3e50; }
+
+/* Skills Flexbox */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.skill-box {
+    background: #2c3e50;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: left;
+}
+
+.skill-box ul { margin-left: 20px; }
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    nav { flex-direction: column; height: auto; padding: 15px; }
+    nav ul { margin-top: 15px; flex-wrap: wrap; justify-content: center; }
+    nav ul li { margin: 5px 10px; }
+    .hero h1 { font-size: 1.8rem; }
+}
+
+footer { background: #1a252f; color: white; padding: 30px; text-align: center; }
